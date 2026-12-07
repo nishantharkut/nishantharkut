@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 196" width="640" height="196" role="img" aria-labelledby="t d" font-family='ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif'>
+<title id="t">TinyRF-KD: 26 of 40 compressed models pass the integer-conversion check</title>
+<desc id="d">Forty model instances: two architectures, two training routes, ten seeds. Twenty-six pass the numerical gates and match the Python integer reference exactly in native C on all 56,301 test records. Fourteen fail and are kept in the repository.</desc>
+<text x="20" y="26" font-size="16" font-weight="600" fill="#f0f6fc">40 compressed models, 26 pass</text>
+<text x="20" y="46" font-size="12" fill="#9198a1">Two architectures, two training routes, ten seeds, converted to integer arithmetic.</text>
+<rect x="20.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="35.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="50.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="65.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="80.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="95.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="110.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="125.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="140.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="155.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="170.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="185.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="200.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="215.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="230.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="245.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="260.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="275.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="290.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="305.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="320.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="335.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="350.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="365.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="380.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="395.0" y="62" width="13.5" height="34" rx="2" fill="#f0f6fc"/>
+<rect x="411.0" y="63" width="11.5" height="32" rx="2" fill="none" stroke="#f0883e" stroke-width="1.5"/>
+<rect x="426.0" y="63" width="11.5" height="32" rx="2" fill="none" stroke="#f0883e" stroke-width="1.5"/>
+<rect x="441.0" y="63" width="11.5" height="32" rx="2" fill="none" stroke="#f0883e" stroke-width="1.5"/>
+<rect x="456.0" y="63" width="11.5" height="32" rx="2" fill="none" stroke="#f0883e" stroke-width="1.5"/>
+<rect x="471.0" y="63" width="11.5" height="32" rx="2" fill="none" stroke="#f0883e" stroke-width="1.5"/>
+<rect x="486.0" y="63" width="11.5" height="32" rx="2" fill="none" stroke="#f0883e" stroke-width="1.5"/>
+<rect x="501.0" y="63" width="11.5" height="32" rx="2" fill="none" stroke="#f0883e" stroke-width="1.5"/>
+<rect x="516.0" y="63" width="11.5" height="32" rx="2" fill="none" stroke="#f0883e" stroke-width="1.5"/>
+<rect x="531.0" y="63" width="11.5" height="32" rx="2" fill="none" stroke="#f0883e" stroke-width="1.5"/>
+<rect x="546.0" y="63" width="11.5" height="32" rx="2" fill="none" stroke="#f0883e" stroke-width="1.5"/>
+<rect x="561.0" y="63" width="11.5" height="32" rx="2" fill="none" stroke="#f0883e" stroke-width="1.5"/>
+<rect x="576.0" y="63" width="11.5" height="32" rx="2" fill="none" stroke="#f0883e" stroke-width="1.5"/>
+<rect x="591.0" y="63" width="11.5" height="32" rx="2" fill="none" stroke="#f0883e" stroke-width="1.5"/>
+<rect x="606.0" y="63" width="11.5" height="32" rx="2" fill="none" stroke="#f0883e" stroke-width="1.5"/>
+<text x="20" y="120" font-size="13" fill="#f0f6fc">26 pass: native C output equals the Python integer reference on all 56,301 test records.</text>
+<text x="620" y="140" font-size="13" text-anchor="end" fill="#f0883e">14 fail the gates. They stay in the repo.</text>
+<text x="20" y="164" font-size="12" fill="#9198a1">Replayed on an ESP32-C3 and an Arduino UNO R4 WiFi: all 337,806 predictions match.</text>
+<text x="20" y="188" font-size="11" fill="#9198a1">The gates were set after seeing the results (post hoc). Source: TinyRF-KD README.</text>
+</svg>
