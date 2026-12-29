@@ -18,12 +18,12 @@ I am an Information Technology student at IIIT Gwalior (graduating 2028). In Oct
 
 ## Open source
 
-19 merged pull requests in five projects, and 15 issues opened in two of them.
+**23 merged upstream pull requests across seven repositories in 2026.** I also investigate bugs, write reproducible reports, and review changes by other contributors.
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/research/oss-merges-dark.svg">
-  <img src="./assets/research/oss-merges-light.svg" width="640" alt="Timeline of 19 merged pull requests in 2026: Mifos web app 2, ESP Website 9, openZIM mwoffliner 5, Talawa Admin 2, erddapy 1.">
+  <img src="./assets/research/oss-merges-light.svg" width="640" alt="Timeline of 23 merged pull requests in 2026: Mifos React 4, Mifos Angular 1, JoinMarket NG 1, ESP Website 9, openZIM mwoffliner 5, Talawa Admin 2, erddapy 1.">
 </picture>
 </p>
 
@@ -31,22 +31,28 @@ I am an Information Technology student at IIIT Gwalior (graduating 2028). In Oct
 
 | Project | What was wrong | What I changed | Pull request |
 |---|---|---|---|
-| **Mifos web app** | Saving Edit User dropped the user's roles and staff. I filed it as MXWAR-366. | Roles and staff are kept on save. 5 files, +363/-31. Approved and merged by a maintainer. | [#327](https://github.com/openMF/mifos-x-web-app-react/pull/327) |
-| **Mifos web app** | Fixed and recurring deposit product pages did not show the deposit amount. | The amount is shown. 5 files, +256/-6. | [#313](https://github.com/openMF/mifos-x-web-app-react/pull/313) |
+| **JoinMarket NG** | The CoinJoin and tumbler takers ignored the daemon's configured data directory. | Passed the daemon's data directory into both builders and added regression tests. | [#694](https://github.com/joinmarket-ng/joinmarket-ng/pull/694) |
+| **Mifos Angular** | Changing a user's office retained stale staff selections and could apply a late response from the previous office. | Cleared staff on office change, cancelled stale requests and covered both Create and Edit User. | [#4434](https://github.com/openMF/web-app/pull/4434) |
+| **Mifos React** | Saving Edit User dropped the user's roles and staff. I filed it as MXWAR-366. | Roles and staff are kept on save. 5 files, +363/-31. Approved and merged by a maintainer. | [#327](https://github.com/openMF/mifos-x-web-app-react/pull/327) |
+| **Mifos React** | Fixed and recurring deposit product pages did not show the deposit amount. | The amount is shown. 5 files, +256/-6. | [#313](https://github.com/openMF/mifos-x-web-app-react/pull/313) |
 | **ESP Website** | Module management forms had no CSRF token. | Added the token to the forms. +92. | [#4691](https://github.com/learning-unlimited/ESP-Website/pull/4691) |
 | **ESP Website** | Module management drag and drop could not be used from the keyboard (WCAG 2.1.1). | Made it keyboard-accessible. +142/-8. | [#4715](https://github.com/learning-unlimited/ESP-Website/pull/4715) |
 | **ESP Website** | The autoscheduler's swap check called a method that does not exist, so swap constraints were silently bypassed ([#5057](https://github.com/learning-unlimited/ESP-Website/issues/5057)). | Fixed the call. +113/-1. | [#5085](https://github.com/learning-unlimited/ESP-Website/pull/5085) |
 | **openZIM mwoffliner** | Images using inline `data:` URLs were broken ([#2670](https://github.com/openzim/mwoffliner/issues/2670)). | Inline `data:` URL images are preserved. 3 files, +25/-1. | [#2672](https://github.com/openzim/mwoffliner/pull/2672) |
 
-I opened the issues behind several of these myself: [13 in ESP Website](https://github.com/learning-unlimited/ESP-Website/issues?q=is%3Aissue+author%3Anishantharkut) and [2 in the Talawa projects](https://github.com/PalisadoesFoundation/talawa-admin/issues?q=is%3Aissue+author%3Anishantharkut).
+I report issues before fixing them when appropriate, including [ESP Website](https://github.com/learning-unlimited/ESP-Website/issues?q=is%3Aissue+author%3Anishantharkut), [JoinMarket NG](https://github.com/joinmarket-ng/joinmarket-ng/issues?q=is%3Aissue+author%3Anishantharkut) and [eventyay](https://github.com/fossasia/eventyay/issues?q=is%3Aissue+author%3Anishantharkut).
 
 <details>
-<summary>All 19 merged pull requests</summary>
+<summary>All 23 merged upstream pull requests</summary>
 
 | Project | Pull request | Merged | Title |
 |---|---|---|---|
-| Mifos web app | [#327](https://github.com/openMF/mifos-x-web-app-react/pull/327) | 2026-12-04 | MXWAR-366: Keep the user's roles and staff when saving Edit User |
-| Mifos web app | [#313](https://github.com/openMF/mifos-x-web-app-react/pull/313) | 2026-11-30 | MXWAR-292: Show the deposit amount on fixed and recurring deposit product details |
+| JoinMarket NG | [#694](https://github.com/joinmarket-ng/joinmarket-ng/pull/694) | 2026-12-27 | fix(jmwalletd): use --data-dir for CoinJoin and tumbler takers |
+| Mifos React | [#355](https://github.com/openMF/mifos-x-web-app-react/pull/355) | 2026-12-20 | MXWAR-389: Let Edit User change the username, password expiry and staff link |
+| Mifos React | [#354](https://github.com/openMF/mifos-x-web-app-react/pull/354) | 2026-12-19 | MXWAR-388: Allow several roles and no staff on Create User |
+| Mifos Angular | [#4434](https://github.com/openMF/web-app/pull/4434) | 2026-12-11 | WEB-1575: Clear the staff when the office changes on Create and Edit User |
+| Mifos React | [#327](https://github.com/openMF/mifos-x-web-app-react/pull/327) | 2026-12-04 | MXWAR-366: Keep the user's roles and staff when saving Edit User |
+| Mifos React | [#313](https://github.com/openMF/mifos-x-web-app-react/pull/313) | 2026-11-30 | MXWAR-292: Show the deposit amount on fixed and recurring deposit product details |
 | ESP Website | [#5085](https://github.com/learning-unlimited/ESP-Website/pull/5085) | 2026-08-14 | autoscheduler: fix swap constraint delegation typo (#5057) |
 | ESP Website | [#4691](https://github.com/learning-unlimited/ESP-Website/pull/4691) | 2026-05-16 | Bug/Security Fix : add {% csrf_token %} to module management forms |
 | ESP Website | [#4715](https://github.com/learning-unlimited/ESP-Website/pull/4715) | 2026-04-01 | Fix: make module management keyboard-accessible (WCAG 2.1.1) |
@@ -66,6 +72,13 @@ I opened the issues behind several of these myself: [13 in ESP Website](https://
 | erddapy | [#442](https://github.com/ioos/erddapy/pull/442) | 2026-03-18 | Fix typo in the xarray_erddap |
 
 </details>
+
+### Investigations and technical reviews
+
+- **OpenSSF BEAR:** [Dependency-risk pilot](https://github.com/ossf/wg-bear/issues/118) across npm, PyPI and Cargo, with reproducible datasets, independent replication and follow-up review of package-to-repository mappings and bundled dependency identity. [SBOM validation](https://github.com/ossf/wg-bear/issues/115) compared names and versions in 698 dependency entries across 24 npm/PyPI roots.
+- **BOMHort:** [Version coverage study](https://github.com/seebom-labs/BOMHort/issues/509#issuecomment-7810227120) using 220 CNCF project SBOMs, and [end-of-life signal analysis](https://github.com/seebom-labs/BOMHort/issues/510#issuecomment-7810228000).
+- **Mifos Copilot:** [Review of audit-log persistence](https://github.com/openMF/mcp-mifosx/pull/761) using a local Fineract instance. Identified a serialized-size mismatch, naming validation differences and stale office caching; the PR author confirmed and addressed the findings.
+- **Shopstr:** [Wallet state race](https://github.com/shopstr-eng/shopstr/pull/1117) reproduced and addressed in an open PR; another contributor independently tested the change against multiple payment and receive scenarios.
 
 ## Security and research
 
@@ -91,6 +104,9 @@ Also in the research account:
 - **[Covid-RARS](https://github.com/nishantharkut-research/Covid-RARS):** a smaller study. Six cough-only COVID classifiers that score 0.74 to 0.87 AUROC on one dataset score 0.48 to 0.55 on another.
 
 ## Selected Projects
+
+**[Zervelith](https://github.com/nishantharkut/zervelith)** &middot; [Demo](https://nishantharkut.github.io/zervelith/) &middot; [Releases](https://github.com/nishantharkut/zervelith/releases)<br>
+Native Rust and Slint Linux display and hardware control center, with Wayland/X11 display backends, DDC/CI monitor calibration, power profiles and hardware-aware thermal controls. Provides packaged Linux releases and documents hardware-specific limitations.
 
 <table>
   <tr>
@@ -123,7 +139,7 @@ Searchable engineering decisions from pull requests and reviews, with 35+ Hono e
         <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/filled-languages-dark.svg">
         <img src="./assets/icons/filled-languages-light.svg" height="30" alt="Python, TypeScript, JavaScript, and C++">
       </picture><br>
-      <sub>Python &middot; TypeScript &middot; JavaScript &middot; C and C++</sub>
+      <sub>Python &middot; TypeScript &middot; JavaScript &middot; Rust &middot; C and C++</sub>
     </td>
   </tr>
   <tr>
